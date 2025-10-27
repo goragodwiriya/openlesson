@@ -1,0 +1,189 @@
+[
+  {
+    "question": "OWASP คืออะไร?",
+    "options": [
+      "ภาษาโปรแกรมสำหรับความปลอดภัย",
+      "องค์กรที่จัดอันดับช่องโหว่ด้านความปลอดภัยเว็บ",
+      "เครื่องมือสแกนความปลอดภัย",
+      "Framework สำหรับพัฒนาเว็บ"
+    ],
+    "correctAnswer": 1,
+    "explanation": "OWASP (Open Web Application Security Project) เป็นองค์กรที่จัดอันดับช่องโหว่ด้านความปลอดภัยเว็บที่พบบ่อย"
+  },
+  {
+    "question": "SQL Injection คืออะไร?",
+    "options": [
+      "การแทรกข้อมูลลงฐานข้อมูล",
+      "การแทรกโค้ด SQL เพื่อโจมตีฐานข้อมูล",
+      "การอัปเดตฐานข้อมูล",
+      "การสำรองฐานข้อมูล"
+    ],
+    "correctAnswer": 1,
+    "explanation": "SQL Injection คือการโจมตีที่แทรกโค้ด SQL เข้าไปในช่องกรอกข้อมูลเพื่อเข้าถึงหรือทำลายข้อมูล"
+  },
+  {
+    "question": "วิธีใดป้องกัน SQL Injection ได้ดีที่สุด?",
+    "options": [
+      "ใช้ addslashes()",
+      "ใช้ Prepared Statements",
+      "ตรวจสอบ input ด้วย if",
+      "ใช้ strip_tags()"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Prepared Statements เป็นวิธีที่ปลอดภัยที่สุดในการป้องกัน SQL Injection"
+  },
+  {
+    "question": "XSS ย่อมาจากอะไร?",
+    "options": [
+      "XML Site Scripting",
+      "Cross-Site Scripting",
+      "eXternal Site Scripting",
+      "eXtra Security Scripting"
+    ],
+    "correctAnswer": 1,
+    "explanation": "XSS ย่อมาจาก Cross-Site Scripting ซึ่งเป็นการโจมตีด้วยการแทรกโค้ด JavaScript"
+  },
+  {
+    "question": "ฟังก์ชันใดป้องกัน XSS?",
+    "options": [
+      "mysql_real_escape_string()",
+      "htmlspecialchars()",
+      "password_hash()",
+      "session_start()"
+    ],
+    "correctAnswer": 1,
+    "explanation": "htmlspecialchars() แปลงอักขระพิเศษเป็น HTML entities เพื่อป้องกัน XSS"
+  },
+  {
+    "question": "CSRF ย่อมาจากอะไร?",
+    "options": [
+      "Cross-Site Request Forgery",
+      "Client-Side Request Forgery",
+      "Cross-Server Request Forgery",
+      "Cyber Security Request Forgery"
+    ],
+    "correctAnswer": 0,
+    "explanation": "CSRF ย่อมาจาก Cross-Site Request Forgery ซึ่งเป็นการโจมตีที่หลอกให้ผู้ใช้ส่งคำขอที่ไม่ได้ตั้งใจ"
+  },
+  {
+    "question": "วิธีใดป้องกัน CSRF?",
+    "options": [
+      "ใช้ HTTPS",
+      "ใช้ CSRF Token",
+      "เข้ารหัสรหัสผ่าน",
+      "ใช้ Prepared Statements"
+    ],
+    "correctAnswer": 1,
+    "explanation": "CSRF Token เป็นวิธีหลักในการป้องกัน CSRF โดยสร้าง Token สำหรับแต่ละ Session"
+  },
+  {
+    "question": "ฟังก์ชันใดใช้เข้ารหัสรหัสผ่านอย่างปลอดภัย?",
+    "options": [
+      "md5()",
+      "sha1()",
+      "password_hash()",
+      "base64_encode()"
+    ],
+    "correctAnswer": 2,
+    "explanation": "password_hash() เป็นฟังก์ชันที่แนะนำสำหรับเข้ารหัสรหัสผ่านใน PHP"
+  },
+  {
+    "question": "ทำไมไม่ควรใช้ MD5 สำหรับเข้ารหัสรหัสผ่าน?",
+    "options": [
+      "ช้าเกินไป",
+      "ไม่ปลอดภัย สามารถถอดรหัสได้ง่าย",
+      "ใช้หน่วยความจำมาก",
+      "ไม่รองรับ PHP เวอร์ชันใหม่"
+    ],
+    "correctAnswer": 1,
+    "explanation": "MD5 ไม่ปลอดภัยเพราะสามารถถอดรหัสได้ง่ายด้วย Rainbow Table และ Brute Force"
+  },
+  {
+    "question": "Rate Limiting ใช้สำหรับอะไร?",
+    "options": [
+      "จำกัดความเร็วเว็บไซต์",
+      "จำกัดจำนวนครั้งการพยายาม Login",
+      "จำกัดขนาดไฟล์",
+      "จำกัดจำนวนผู้ใช้"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Rate Limiting ใช้จำกัดจำนวนครั้งการพยายาม Login เพื่อป้องกัน Brute Force Attack"
+  },
+  {
+    "question": "RBAC ย่อมาจากอะไร?",
+    "options": [
+      "Role-Based Access Control",
+      "Rule-Based Access Control",
+      "Remote-Based Access Control",
+      "Request-Based Access Control"
+    ],
+    "correctAnswer": 0,
+    "explanation": "RBAC ย่อมาจาก Role-Based Access Control ซึ่งเป็นการควบคุมสิทธิ์ตาม Role"
+  },
+  {
+    "question": "Cookie Attribute ใดป้องกันไม่ให้ JavaScript เข้าถึง Cookie?",
+    "options": [
+      "secure",
+      "httponly",
+      "samesite",
+      "protected"
+    ],
+    "correctAnswer": 1,
+    "explanation": "httponly attribute ป้องกันไม่ให้ JavaScript เข้าถึง Cookie เพื่อป้องกัน XSS"
+  },
+  {
+    "question": "HTTPS ใช้เทคโนโลยีใดในการเข้ารหัส?",
+    "options": [
+      "MD5",
+      "SSL/TLS",
+      "SHA-256",
+      "AES"
+    ],
+    "correctAnswer": 1,
+    "explanation": "HTTPS ใช้ SSL/TLS ในการเข้ารหัสข้อมูลระหว่างการส่ง"
+  },
+  {
+    "question": "Security Header ใดป้องกัน Clickjacking?",
+    "options": [
+      "X-XSS-Protection",
+      "X-Frame-Options",
+      "Content-Security-Policy",
+      "Strict-Transport-Security"
+    ],
+    "correctAnswer": 1,
+    "explanation": "X-Frame-Options ป้องกัน Clickjacking โดยไม่ให้เว็บไซต์ถูกฝังใน iframe"
+  },
+  {
+    "question": "ข้อใดควรตรวจสอบเมื่ออัปโหลดไฟล์?",
+    "options": [
+      "ขนาดไฟล์",
+      "MIME Type",
+      "Extension",
+      "ทุกข้อถูกต้อง"
+    ],
+    "correctAnswer": 3,
+    "explanation": "ควรตรวจสอบทั้งขนาดไฟล์, MIME Type และ Extension เพื่อความปลอดภัย"
+  },
+  {
+    "question": "ทำไมไม่ควรแสดง Error Message ในโปรเจกต์จริง?",
+    "options": [
+      "ทำให้เว็บช้า",
+      "เปิดเผยข้อมูลระบบที่เป็นอันตราย",
+      "ทำให้ผู้ใช้สับสน",
+      "ใช้หน่วยความจำมาก"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Error Message อาจเปิดเผยข้อมูลระบบที่ผู้โจมตีสามารถนำไปใช้ประโยชน์ได้"
+  },
+  {
+    "question": "Environment Variables ใช้สำหรับอะไร?",
+    "options": [
+      "เก็บข้อมูลการเชื่อมต่อฐานข้อมูล",
+      "เก็บข้อมูลลับที่ไม่ควรอยู่ในโค้ด",
+      "แยกการตั้งค่าระหว่าง Development และ Production",
+      "ทุกข้อถูกต้อง"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Environment Variables ใช้เก็บข้อมูลลับและการตั้งค่าที่แตกต่างกันในแต่ละสภาพแวดล้อม"
+  }
+]

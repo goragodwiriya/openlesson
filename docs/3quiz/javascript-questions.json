@@ -1,0 +1,167 @@
+[
+    {
+      "question": "วิธีใดเป็นวิธีที่แนะนำในการเรียกใช้ JavaScript ในหน้าเว็บ?",
+    "options": [
+      "Inline - ใส่โค้ดใน attribute ของแท็ก HTML",
+      "Internal - ใส่โค้ดภายในแท็ก &lt;script&gt; ในเอกสาร HTML",
+      "External - สร้างไฟล์ .js แยกต่างหาก",
+      "ทุกวิธีเหมาะสมเท่ากัน"
+    ],
+    "correctAnswer": 2,
+    "explanation": "External JavaScript เป็นวิธีที่แนะนำเพราะแยกโค้ดออกจาก HTML ทำให้จัดการง่าย และสามารถ cache ได้"
+  },
+  {
+    "question": "ข้อใดคือความแตกต่างระหว่าง let และ const?",
+    "options": [
+      "let ใช้สำหรับตัวเลข, const ใช้สำหรับข้อความ",
+      "let สามารถเปลี่ยนค่าได้, const เป็นค่าคงที่",
+      "let ใช้ใน function, const ใช้นอก function",
+      "ไม่มีความแตกต่าง"
+    ],
+    "correctAnswer": 1,
+    "explanation": "let ใช้สำหรับตัวแปรที่สามารถเปลี่ยนค่าได้ ส่วน const ใช้สำหรับค่าคงที่ที่ไม่สามารถเปลี่ยนแปลงได้"
+  },
+  {
+    "question": "Operator ใดใช้ตรวจสอบความเท่ากันทั้งค่าและชนิดข้อมูล?",
+    "options": [
+      "==",
+      "===",
+      "=",
+      "!="
+    ],
+    "correctAnswer": 1,
+    "explanation": "=== (strict equality) ตรวจสอบทั้งค่าและชนิดข้อมูล ส่วน == (loose equality) ตรวจสอบเฉพาะค่า"
+  },
+  {
+    "question": "โค้ดใดแสดงผลลัพธ์ที่ถูกต้องสำหรับ for loop ที่วนซ้ำ 3 รอบ?",
+    "options": [
+      "for (let i = 0; i < 3; i++)",
+      "for (let i = 1; i <= 3; i++)",
+      "for (let i = 0; i <= 3; i++)",
+      "ทั้ง A และ B ถูกต้อง"
+    ],
+    "correctAnswer": 3,
+    "explanation": "ทั้ง for (let i = 0; i < 3; i++) และ for (let i = 1; i <= 3; i++) จะวนซ้ำ 3 รอบ แต่เริ่มต้นที่ค่าต่างกัน"
+  },
+  {
+    "question": "Arrow Function ใดเขียนถูกต้อง?",
+    "options": [
+      "const add = (a, b) => { return a + b; }",
+      "const add = (a, b) => a + b;",
+      "const add = a, b => a + b;",
+      "ทั้ง A และ B ถูกต้อง"
+    ],
+    "correctAnswer": 3,
+    "explanation": "ทั้งสองรูปแบบถูกต้อง รูปแบบที่สั้นกว่าจะ return โดยอัตโนมัติถ้าเป็นนิพจน์เดียว"
+  },
+  {
+    "question": "Scope ใดที่ตัวแปรสามารถเข้าถึงได้จากทุกที่ในโปรแกรม?",
+    "options": [
+      "Local Scope",
+      "Function Scope",
+      "Block Scope",
+      "Global Scope"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Global Scope คือตัวแปรที่ประกาศนอกฟังก์ชัน สามารถเข้าถึงได้จากทุกที่ในโปรแกรม"
+  },
+  {
+    "question": "Method ใดใช้เลือก Element แรกที่ตรงกับ CSS Selector?",
+    "options": [
+      "document.getElementById()",
+      "document.querySelector()",
+      "document.querySelectorAll()",
+      "document.getElementsByClassName()"
+    ],
+    "correctAnswer": 1,
+    "explanation": "document.querySelector() เลือก Element แรกที่ตรงกับ CSS Selector ที่กำหนด"
+  },
+  {
+    "question": "วิธีใดเป็นวิธีที่แนะนำในการจัดการ Event?",
+    "options": [
+      "element.onclick = function() {}",
+      "element.addEventListener('click', function() {})",
+      "&lt;button onclick='function()'&gt;",
+      "ทุกวิธีเหมาะสมเท่ากัน"
+    ],
+    "correctAnswer": 1,
+    "explanation": "addEventListener เป็นวิธีที่แนะนำเพราะสามารถเพิ่ม Event Handler หลายตัวได้ และจัดการ Event ได้ดีกว่า"
+  },
+  {
+    "question": "คำสั่งใดใช้ป้องกันไม่ให้ฟอร์มส่งข้อมูลตามปกติ?",
+    "options": [
+      "event.stopPropagation()",
+      "event.preventDefault()",
+      "return false;",
+      "event.stop()"
+    ],
+    "correctAnswer": 1,
+    "explanation": "event.preventDefault() ใช้ป้องกันพฤติกรรมเริ่มต้นของ Event เช่น การส่งฟอร์ม"
+  },
+  {
+    "question": "Fetch API ใช้สำหรับอะไร?",
+    "options": [
+      "ดึงข้อมูลจาก DOM",
+      "สื่อสารกับเซิร์ฟเวอร์แบบ Asynchronous",
+      "สร้าง Element ใหม่",
+      "จัดการ Event"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Fetch API ใช้สำหรับส่ง Request ไปยัง Server และรับ Response กลับมาแบบ Asynchronous"
+  },
+  {
+    "question": "โค้ดใดเปลี่ยนเนื้อหาข้อความของ Element ได้ถูกต้อง?",
+    "options": [
+      "element.innerHTML = 'ข้อความใหม่';",
+      "element.textContent = 'ข้อความใหม่';",
+      "element.innerText = 'ข้อความใหม่';",
+      "ทุกข้อถูกต้อง"
+    ],
+    "correctAnswer": 3,
+    "explanation": "ทั้งสามวิธีสามารถเปลี่ยนเนื้อหาข้อความได้ แต่ textContent เป็นวิธีที่ปลอดภัยที่สุดเพราะไม่ parse HTML"
+  },
+  {
+    "question": "วิธีใดเพิ่ม Class ให้กับ Element?",
+    "options": [
+      "element.class = 'active';",
+      "element.className = 'active';",
+      "element.classList.add('active');",
+      "ทั้ง B และ C ถูกต้อง"
+    ],
+    "correctAnswer": 3,
+    "explanation": "ทั้ง className และ classList.add() ใช้ได้ แต่ classList.add() ดีกว่าเพราะไม่เขียนทับ class เดิม"
+  },
+  {
+    "question": "การทำงานแบบ Asynchronous คืออะไร?",
+    "options": [
+      "โค้ดทำงานทีละบรรทัดตามลำดับ",
+      "โค้ดบางส่วนทำงานในพื้นหลังโดยไม่บล็อกโค้ดส่วนอื่น",
+      "โค้ดทำงานพร้อมกันทุกบรรทัด",
+      "โค้ดทำงานย้อนกลับ"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Asynchronous คือการที่โค้ดบางส่วนทำงานในพื้นหลังได้ โดยไม่บล็อกการทำงานของโค้ดส่วนอื่น"
+  },
+  {
+    "question": "Method ใดใช้สร้าง Element ใหม่ใน JavaScript?",
+    "options": [
+      "document.createElement()",
+      "document.newElement()",
+      "document.addElement()",
+      "document.makeElement()"
+    ],
+    "correctAnswer": 0,
+    "explanation": "document.createElement() ใช้สำหรับสร้าง Element ใหม่ใน JavaScript"
+  },
+  {
+    "question": "ข้อใดเป็นตัวอย่างของ Event?",
+    "options": [
+      "การคลิกปุ่ม",
+      "การพิมพ์ในช่องกรอกข้อมูล",
+      "การโหลดหน้าเว็บ",
+      "ทุกข้อถูกต้อง"
+    ],
+    "correctAnswer": 3,
+    "explanation": "Event คือการกระทำที่เกิดขึ้นกับ Element เช่น click, keypress, load เป็นต้น"
+  }
+]

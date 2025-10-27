@@ -1,0 +1,97 @@
+[
+    {
+        "question": "CSS ย่อมาจากอะไร?",
+        "options": [
+            "Cascading Style Sheets",
+            "Computer Style Sheets",
+            "Creative Style System",
+            "Colorful Style Sheets"
+        ],
+        "correct": 0,
+        "explanation": "CSS ย่อมาจาก Cascading Style Sheets ใช้สำหรับจัดรูปแบบเว็บเพจ"
+    },
+    {
+        "question": "Selector ใดใช้สำหรับเลือก Element ที่มี class='container'?",
+        "options": ["#container", ".container", "container", "*container"],
+        "correct": 1,
+        "explanation": ". (จุด) ใช้สำหรับ Class Selector"
+    },
+    {
+        "question": "Property ใดใช้สำหรับเปลี่ยนสีพื้นหลัง?",
+        "options": ["color", "bg-color", "background-color", "bgcolor"],
+        "correct": 2,
+        "explanation": "background-color ใช้สำหรับกำหนดสีพื้นหลัง"
+    },
+    {
+        "question": "Box Model ประกอบด้วยอะไรบ้าง (จากในสุดไปนอกสุด)?",
+        "options": [
+            "Margin, Border, Padding, Content",
+            "Content, Padding, Border, Margin",
+            "Content, Border, Padding, Margin",
+            "Padding, Content, Border, Margin"
+        ],
+        "correct": 1,
+        "explanation": "Box Model เรียงจากในสุดไปนอกสุด: Content → Padding → Border → Margin"
+    },
+    {
+        "question": "display: flex; ใช้สำหรับอะไร?",
+        "options": [
+            "ซ่อน Element",
+            "จัดวาง Layout แบบยืดหยุ่น",
+            "เปลี่ยนสี",
+            "สร้าง Animation"
+        ],
+        "correct": 1,
+        "explanation": "Flexbox ใช้สำหรับจัดวาง Layout แบบยืดหยุ่นในมิติเดียว"
+    },
+    {
+        "question": "หน่วยวัดใดเหมาะสำหรับ Responsive Design?",
+        "options": ["px", "rem", "cm", "pt"],
+        "correct": 1,
+        "explanation": "rem เป็นหน่วยวัดแบบ Relative เหมาะสำหรับ Responsive Design"
+    },
+    {
+        "question": "@media ใช้สำหรับอะไร?",
+        "options": [
+            "เพิ่มรูปภาพ",
+            "สร้าง Animation",
+            "ทำ Responsive Design",
+            "เชื่อมโยง JavaScript"
+        ],
+        "correct": 2,
+        "explanation": "@media (Media Queries) ใช้สำหรับทำ Responsive Design"
+    },
+    {
+        "question": "position: absolute; จะอ้างอิงตำแหน่งจากอะไร?",
+        "options": [
+            "viewport",
+            "parent ที่มี position",
+            "ตำแหน่งเดิม",
+            "body"
+        ],
+        "correct": 1,
+        "explanation": "position: absolute; จะอ้างอิงจาก parent ที่มี position (relative, absolute, fixed)"
+    },
+    {
+        "question": "z-index ใช้สำหรับอะไร?",
+        "options": [
+            "กำหนดขนาด",
+            "กำหนดลำดับชั้น",
+            "กำหนดสี",
+            "กำหนดตำแหน่ง"
+        ],
+        "correct": 1,
+        "explanation": "z-index ใช้กำหนดลำดับชั้นของ Element (ซ้อนทับกัน)"
+    },
+    {
+        "question": "transition ใช้สำหรับอะไร?",
+        "options": [
+            "เปลี่ยนหน้า",
+            "สร้างการเปลี่ยนผ่านที่ราบรื่น",
+            "ซ่อน Element",
+            "เปลี่ยนภาษา"
+        ],
+        "correct": 1,
+        "explanation": "transition ใช้สร้างการเปลี่ยนผ่าน CSS Property อย่างราบรื่น"
+    }
+]

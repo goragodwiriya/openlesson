@@ -1,0 +1,167 @@
+[
+  {
+    "question": "โค้ด PHP ต้องอยู่ภายในแท็กใด?",
+    "options": [
+      "&lt;script&gt; และ &lt;/script&gt;",
+      "&lt;?php และ ?&gt;",
+      "&lt;php&gt; และ &lt;/php&gt;",
+      "{% และ %}"
+    ],
+    "correctAnswer": 1,
+    "explanation": "โค้ด PHP ต้องอยู่ภายในแท็ก &lt;?php และ ?&gt;"
+  },
+  {
+    "question": "ตัวแปรใน PHP ขึ้นต้นด้วยอะไร?",
+    "options": [
+      "@",
+      "#",
+      "$",
+      "&"
+    ],
+    "correctAnswer": 2,
+    "explanation": "ตัวแปรใน PHP ขึ้นต้นด้วยเครื่องหมาย $ เช่น $name, $age"
+  },
+  {
+    "question": "Superglobal ใดใช้รับข้อมูลจากฟอร์มที่ส่งแบบ POST?",
+    "options": [
+      "$_GET",
+      "$_POST",
+      "$_REQUEST",
+      "$_FORM"
+    ],
+    "correctAnswer": 1,
+    "explanation": "$_POST ใช้รับข้อมูลจากฟอร์มที่ส่งด้วย method='POST'"
+  },
+  {
+    "question": "ข้อใดเป็นข้อดีของการใช้ method='POST' เมื่อเทียบกับ GET?",
+    "options": [
+      "ข้อมูลไม่แสดงใน URL",
+      "เหมาะสำหรับข้อมูลที่ละเอียดอ่อน",
+      "ไม่มีข้อจำกัดขนาดข้อมูล",
+      "ทุกข้อถูกต้อง"
+    ],
+    "correctAnswer": 3,
+    "explanation": "POST มีข้อดีคือข้อมูลไม่แสดงใน URL, เหมาะสำหรับข้อมูลละเอียดอ่อน และไม่มีข้อจำกัดขนาดข้อมูล"
+  },
+  {
+    "question": "ฟังก์ชันใดใช้ป้องกัน XSS เมื่อแสดงข้อมูลจากผู้ใช้?",
+    "options": [
+      "strip_tags()",
+      "htmlspecialchars()",
+      "addslashes()",
+      "mysql_real_escape_string()"
+    ],
+    "correctAnswer": 1,
+    "explanation": "htmlspecialchars() แปลงอักขระพิเศษเป็น HTML entities เพื่อป้องกัน XSS"
+  },
+  {
+    "question": "PDO ย่อมาจากอะไร?",
+    "options": [
+      "PHP Data Object",
+      "PHP Database Object",
+      "PHP Data Operations",
+      "PHP Database Operations"
+    ],
+    "correctAnswer": 0,
+    "explanation": "PDO ย่อมาจาก PHP Data Objects ซึ่งเป็นวิธีที่ทันสมัยในการเชื่อมต่อฐานข้อมูล"
+  },
+  {
+    "question": "ข้อใดเป็นข้อดีของ PDO?",
+    "options": [
+      "รองรับหลายฐานข้อมูล",
+      "ป้องกัน SQL Injection ด้วย Prepared Statements",
+      "เขียนโค้ดแบบ Object-Oriented",
+      "ทุกข้อถูกต้อง"
+    ],
+    "correctAnswer": 3,
+    "explanation": "PDO มีข้อดีหลายอย่าง รวมถึงรองรับหลายฐานข้อมูล, ป้องกัน SQL Injection และเขียนโค้ดแบบ OOP"
+  },
+  {
+    "question": "คำสั่ง SQL ใดใช้ดึงข้อมูลจากฐานข้อมูล?",
+    "options": [
+      "INSERT",
+      "SELECT",
+      "UPDATE",
+      "DELETE"
+    ],
+    "correctAnswer": 1,
+    "explanation": "SELECT ใช้สำหรับดึงข้อมูลจากฐานข้อมูล"
+  },
+  {
+    "question": "วิธีใดปลอดภัยที่สุดในการป้องกัน SQL Injection?",
+    "options": [
+      "ใช้ addslashes()",
+      "ใช้ mysql_real_escape_string()",
+      "ใช้ Prepared Statements",
+      "ตรวจสอบ input ด้วย if statement"
+    ],
+    "correctAnswer": 2,
+    "explanation": "Prepared Statements เป็นวิธีที่ปลอดภัยที่สุดในการป้องกัน SQL Injection"
+  },
+  {
+    "question": "ฟังก์ชันใดใช้เข้ารหัสรหัสผ่านอย่างปลอดภัย?",
+    "options": [
+      "md5()",
+      "sha1()",
+      "password_hash()",
+      "crypt()"
+    ],
+    "correctAnswer": 2,
+    "explanation": "password_hash() เป็นฟังก์ชันที่แนะนำสำหรับเข้ารหัสรหัสผ่านใน PHP"
+  },
+  {
+    "question": "ฟังก์ชันใดใช้ตรวจสอบรหัสผ่านที่เข้ารหัสแล้ว?",
+    "options": [
+      "password_verify()",
+      "password_check()",
+      "password_compare()",
+      "password_match()"
+    ],
+    "correctAnswer": 0,
+    "explanation": "password_verify() ใช้ตรวจสอบว่ารหัสผ่านตรงกับ hash ที่เก็บไว้หรือไม่"
+  },
+  {
+    "question": "ฟังก์ชันใดต้องเรียกใช้ก่อนโค้ด HTML เพื่อเริ่ม Session?",
+    "options": [
+      "session_create()",
+      "session_init()",
+      "session_start()",
+      "start_session()"
+    ],
+    "correctAnswer": 2,
+    "explanation": "session_start() ต้องเรียกใช้ก่อนโค้ด HTML เพื่อเริ่มต้น Session"
+  },
+  {
+    "question": "Named Parameter ใน PDO เขียนอย่างไร?",
+    "options": [
+      "?",
+      ":name",
+      "$name",
+      "@name"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Named Parameter ใน PDO ใช้เครื่องหมาย : นำหน้า เช่น :name, :email"
+  },
+  {
+    "question": "Method ใดใช้ดึงข้อมูลทั้งหมดจาก PDO Statement?",
+    "options": [
+      "fetch()",
+      "fetchAll()",
+      "getAll()",
+      "selectAll()"
+    ],
+    "correctAnswer": 1,
+    "explanation": "fetchAll() ใช้ดึงข้อมูลทั้งหมดจาก PDO Statement เป็น Array"
+  },
+  {
+    "question": "ข้อใดไม่ใช่ส่วนหนึ่งของ CRUD?",
+    "options": [
+      "Create",
+      "Read",
+      "Upload",
+      "Delete"
+    ],
+    "correctAnswer": 2,
+    "explanation": "CRUD ประกอบด้วย Create, Read, Update, Delete ไม่มี Upload"
+  }
+]

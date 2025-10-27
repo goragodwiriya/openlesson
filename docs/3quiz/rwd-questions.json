@@ -1,0 +1,167 @@
+[
+  {
+    "question": "RWD ย่อมาจากอะไร?",
+    "options": [
+      "Responsive Web Development",
+      "Responsive Web Design",
+      "Reactive Web Design",
+      "Relative Web Design"
+    ],
+    "correctAnswer": 1,
+    "explanation": "RWD ย่อมาจาก Responsive Web Design ซึ่งเป็นแนวทางการออกแบบเว็บที่ตอบสนองทุกขนาดหน้าจอ"
+  },
+  {
+    "question": "เสาหลักทั้ง 3 ของ RWD คืออะไร?",
+    "options": [
+      "HTML, CSS, JavaScript",
+      "Fluid Grids, Flexible Images, Media Queries",
+      "Mobile, Tablet, Desktop",
+      "Header, Content, Footer"
+    ],
+    "correctAnswer": 1,
+    "explanation": "เสาหลัก 3 ของ RWD คือ Fluid Grids, Flexible Images/Media และ Media Queries"
+  },
+  {
+    "question": "Viewport Meta Tag ที่ถูกต้องคือข้อใด?",
+    "options": [
+      "&lt;meta name='viewport' content='width=100%'&gt;",
+      "&lt;meta name='viewport' content='width=device-width, initial-scale=1.0'&gt;",
+      "&lt;meta name='viewport' content='responsive=true'&gt;",
+      "&lt;meta name='viewport' content='mobile-friendly'&gt;"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Viewport Meta Tag ที่ถูกต้องคือ width=device-width, initial-scale=1.0"
+  },
+  {
+    "question": "แนวคิด Mobile-First คืออะไร?",
+    "options": [
+      "ออกแบบสำหรับมือถืออย่างเดียว",
+      "เขียน CSS สำหรับมือถือก่อน แล้วใช้ Media Queries สำหรับจอใหญ่",
+      "ทดสอบบนมือถือก่อนเสมอ",
+      "ใช้ Framework สำหรับมือถือ"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Mobile-First คือการเขียน CSS สำหรับหน้าจอเล็กก่อน แล้วใช้ Media Queries เพิ่ม Style สำหรับหน้าจอใหญ่"
+  },
+  {
+    "question": "CSS ใดทำให้รูปภาพไม่ล้นจาก Container?",
+    "options": [
+      "img { width: 100%; }",
+      "img { max-width: 100%; height: auto; }",
+      "img { size: responsive; }",
+      "img { fit: container; }"
+    ],
+    "correctAnswer": 1,
+    "explanation": "max-width: 100% และ height: auto ทำให้รูปภาพปรับขนาดตาม Container โดยรักษาสัดส่วน"
+  },
+  {
+    "question": "Media Query สำหรับหน้าจอขนาดอย่างน้อย 768px เขียนอย่างไร?",
+    "options": [
+      "@media (width: 768px)",
+      "@media (min-width: 768px)",
+      "@media (max-width: 768px)",
+      "@media screen and (768px)"
+    ],
+    "correctAnswer": 1,
+    "explanation": "@media (min-width: 768px) ใช้สำหรับหน้าจอที่มีความกว้างอย่างน้อย 768px ขึ้นไป"
+  },
+  {
+    "question": "Breakpoint คืออะไร?",
+    "options": [
+      "จุดที่เว็บไซต์พัง",
+      "จุดเปลี่ยนของขนาดหน้าจอที่ CSS เปลี่ยนแปลง Layout",
+      "จุดหยุดของโค้ด",
+      "ขนาดหน้าจอมาตรฐาน"
+    ],
+    "correctAnswer": 1,
+    "explanation": "Breakpoint คือจุดเปลี่ยนของขนาดหน้าจอที่เราสั่งให้ CSS เปลี่ยนแปลง Layout"
+  },
+  {
+    "question": "หน่วยวัดใดเป็น Relative Unit?",
+    "options": [
+      "px",
+      "pt",
+      "%",
+      "cm"
+    ],
+    "correctAnswer": 2,
+    "explanation": "% เป็น Relative Unit ที่ปรับขนาดตามองค์ประกอบแม่ ส่วน px, pt, cm เป็น Absolute Unit"
+  },
+  {
+    "question": "Flexbox Property ใดใช้กำหนดสัดส่วนของ Item?",
+    "options": [
+      "flex-size",
+      "flex",
+      "flex-ratio",
+      "flex-proportion"
+    ],
+    "correctAnswer": 1,
+    "explanation": "flex property ใช้กำหนดสัดส่วนของ flex item เช่น flex: 1, flex: 2"
+  },
+  {
+    "question": "Grid Property ใดสร้างคอลัมน์ที่ปรับขนาดอัตโนมัติ?",
+    "options": [
+      "grid-template-columns: auto;",
+      "grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));",
+      "grid-template-columns: responsive;",
+      "grid-template-columns: flexible;"
+    ],
+    "correctAnswer": 1,
+    "explanation": "repeat(auto-fit, minmax(250px, 1fr)) สร้างคอลัมน์ที่ปรับจำนวนอัตโนมัติตามพื้นที่ว่าง"
+  },
+  {
+    "question": "ข้อใดเป็นขนาด Breakpoint ทั่วไปสำหรับ Tablet?",
+    "options": [
+      "480px",
+      "768px",
+      "1024px",
+      "1200px"
+    ],
+    "correctAnswer": 1,
+    "explanation": "768px เป็น Breakpoint ทั่วไปสำหรับ Tablet (768px - 991px)"
+  },
+  {
+    "question": "max-width ใช้สำหรับอะไร?",
+    "options": [
+      "กำหนดความกว้างสูงสุด",
+      "กำหนดความกว้างต่ำสุด",
+      "กำหนดความสูงสูงสุด",
+      "กำหนดขนาดตัวอักษร"
+    ],
+    "correctAnswer": 0,
+    "explanation": "max-width กำหนดความกว้างสูงสุดของ Element เพื่อไม่ให้กว้างเกินไปบนจอใหญ่"
+  },
+  {
+    "question": "CSS ใดจัด Container ให้อยู่กึ่งกลาง?",
+    "options": [
+      "margin: center;",
+      "margin: 0 auto;",
+      "align: center;",
+      "position: center;"
+    ],
+    "correctAnswer": 1,
+    "explanation": "margin: 0 auto; จัด Element ให้อยู่กึ่งกลางในแนวนอน"
+  },
+  {
+    "question": "vw และ vh หมายถึงอะไร?",
+    "options": [
+      "vertical width และ horizontal height",
+      "viewport width และ viewport height",
+      "variable width และ variable height",
+      "view width และ view height"
+    ],
+    "correctAnswer": 1,
+    "explanation": "vw (viewport width) และ vh (viewport height) เป็นหน่วยวัดที่สัมพันธ์กับขนาดหน้าจอ"
+  },
+  {
+    "question": "ข้อใดเป็นข้อดีของ RWD?",
+    "options": [
+      "ใช้ URL เดียวสำหรับทุกอุปกรณ์",
+      "ง่ายต่อการบำรุงรักษา",
+      "SEO ดีกว่า",
+      "ทุกข้อถูกต้อง"
+    ],
+    "correctAnswer": 3,
+    "explanation": "RWD มีข้อดีหลายอย่าง รวมถึงใช้ URL เดียว, ง่ายต่อการบำรุงรักษา และ SEO ดีกว่า"
+  }
+]

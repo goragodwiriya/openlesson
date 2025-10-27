@@ -1,0 +1,72 @@
+[
+    {
+        "question": "HTML ย่อมาจากอะไร?",
+        "options": [
+            "Hyper Text Markup Language",
+            "High Tech Modern Language",
+            "Home Tool Markup Language",
+            "Hyperlinks and Text Markup Language"
+        ],
+        "correct": 0,
+        "explanation": "HTML ย่อมาจาก HyperText Markup Language ซึ่งเป็นภาษามาตรฐานสำหรับสร้างเว็บเพจ"
+    },
+    {
+        "question": "แท็กใดใช้สำหรับสร้างหัวเรื่องที่ใหญ่ที่สุด?",
+        "options": ["&lt;h6&gt;", "&lt;heading&gt;", "&lt;h1&gt;", "&lt;head&gt;"],
+        "correct": 2,
+        "explanation": "&lt;h1&gt; เป็นแท็กหัวเรื่องที่ใหญ่ที่สุดและสำคัญที่สุด ควรมีเพียงหนึ่งอันต่อหน้า"
+    },
+    {
+        "question": "แท็กใดใช้สำหรับสร้างลิงก์?",
+        "options": ["&lt;link&gt;", "&lt;a&gt;", "&lt;href&gt;", "&lt;url&gt;"],
+        "correct": 1,
+        "explanation": "&lt;a&gt; (anchor) ใช้สำหรับสร้างลิงก์ โดยใช้ attribute href เพื่อระบุปลายทาง"
+    },
+    {
+        "question": "Attribute ใดใช้เพื่อกำหนดข้อความทดแทนสำหรับรูปภาพ?",
+        "options": ["title", "alt", "src", "description"],
+        "correct": 1,
+        "explanation": "alt attribute ใช้สำหรับข้อความอธิบายรูปภาพ สำคัญสำหรับ SEO และ Accessibility"
+    },
+    {
+        "question": "แท็กใดใช้สำหรับสร้างรายการแบบมีลำดับ?",
+        "options": ["&lt;ul&gt;", "&lt;ol&gt;", "&lt;list&gt;", "&lt;dl&gt;"],
+        "correct": 1,
+        "explanation": "&lt;ol&gt; (ordered list) ใช้สำหรับรายการที่มีลำดับ (1, 2, 3...)"
+    },
+    {
+        "question": "แท็กใดใช้สำหรับสร้างตาราง?",
+        "options": ["&lt;table&gt;", "&lt;tab&gt;", "&lt;grid&gt;", "&lt;data&gt;"],
+        "correct": 0,
+        "explanation": "&lt;table&gt; ใช้สำหรับสร้างตาราง ร่วมกับ &lt;tr&gt;, &lt;td&gt;, &lt;th&gt;"
+    },
+    {
+        "question": "แท็กใดเป็น Semantic HTML?",
+        "options": ["&lt;div&gt;", "&lt;span&gt;", "&lt;section&gt;", "&lt;container&gt;"],
+        "correct": 2,
+        "explanation": "&lt;section&gt; เป็น Semantic HTML ที่มีความหมายชัดเจน ช่วยให้ Search Engine เข้าใจโครงสร้างได้ดีขึ้น"
+    },
+    {
+        "question": "แท็กใดใช้สำหรับสร้างฟอร์ม?",
+        "options": ["&lt;form&gt;", "&lt;input&gt;", "&lt;field&gt;", "&lt;data&gt;"],
+        "correct": 0,
+        "explanation": "&lt;form&gt; เป็นแท็กหลักสำหรับสร้างฟอร์ม ภายในจะมี &lt;input&gt;, &lt;button&gt; ต่างๆ"
+    },
+    {
+        "question": "&lt;!DOCTYPE html&gt; มีหน้าที่อะไร?",
+        "options": [
+            "กำหนดชื่อเอกสาร",
+            "บอกเบราว์เซอร์ว่าเป็น HTML5",
+            "เชื่อมโยง CSS",
+            "สร้างหัวเรื่อง"
+        ],
+        "correct": 1,
+        "explanation": "&lt;!DOCTYPE html&gt; บอกเบราว์เซอร์ว่าเอกสารนี้เป็น HTML5"
+    },
+    {
+        "question": "แท็กใดใช้สำหรับขึ้นบรรทัดใหม่?",
+        "options": ["&lt;break&gt;", "&lt;br&gt;", "&lt;lb&gt;", "&lt;newline&gt;"],
+        "correct": 1,
+        "explanation": "&lt;br&gt; (break) ใช้สำหรับขึ้นบรรทัดใหม่ เป็น self-closing tag"
+    }
+]

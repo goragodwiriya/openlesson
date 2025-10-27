@@ -1,0 +1,18 @@
+# Allow direct access to PHP files in projects folder
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Allow direct access to all files in projects folder
+    RewriteRule ^ - [L]
+</IfModule>
+
+# Enable directory browsing for project listing
+Options +Indexes
+
+# Set default index files
+DirectoryIndex index.php index.html
+
+# Enable PHP
+<FilesMatch "\.php$">
+    SetHandler application/x-httpd-php
+</FilesMatch>
